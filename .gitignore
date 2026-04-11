@@ -196,3 +196,6 @@ backend/data/processed/
 # OS
 .DS_Store
 Thumbs.db
+
+# Personal / not for repo
+POST.md
