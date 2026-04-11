@@ -24,7 +24,7 @@ export default function Sidebar() {
         <Activity className="text-brand-500 shrink-0" size={24} />
         <div>
           <p className="text-white font-semibold text-sm leading-tight">Olist Analytics</p>
-          <p className="text-slate-400 text-xs">Data Science CW2</p>
+          {/* <p className="text-slate-400 text-xs">Data Science CW2</p> */}
         </div>
       </div>
 
@@ -52,7 +52,7 @@ export default function Sidebar() {
       {/* Footer */}
       <div className="px-6 py-4 border-t border-slate-700">
         <p className="text-slate-500 text-xs">Team Inferno © 2026</p>
-        <p className="text-slate-600 text-xs mt-0.5">NIBM · Coventry University</p>
+        {/* <p className="text-slate-600 text-xs mt-0.5">NIBM · Coventry University</p> */}
       </div>
     </aside>
   )

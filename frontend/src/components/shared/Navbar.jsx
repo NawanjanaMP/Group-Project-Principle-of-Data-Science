@@ -24,7 +24,7 @@ export default function Navbar() {
           <Bell size={20} />
         </button>
         <div className="w-8 h-8 rounded-full bg-brand-600 flex items-center justify-center">
-          <span className="text-white text-xs font-bold">DS</span>
+          <span className="text-white text-xs font-bold">OA</span>
         </div>
       </div>
     </header>
